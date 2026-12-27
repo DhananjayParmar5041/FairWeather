@@ -1,0 +1,6 @@
+{
+  "name": "Fairweather",
+  "description": "A clean weather website displaying live current temperature, hourly curve, 7-day forecast, and saved cities worldwide.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
